@@ -1,0 +1,23 @@
+{
+  "name": "@devplaninc/domutils-compat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Patched domutils with legacy domhandler type guard exports",
+  "license": "UNLICENSED",
+  "main": "index.cjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.13.0"
+  },
+  "dependencies": {
+    "domutils-modern": "npm:domutils@^4.1.2",
+    "domhandler": "^6.0.1"
+  }
+}
